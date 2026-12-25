@@ -1,23 +1,14 @@
-<!-- amber-on-charcoal · accent #E3B341 · cards use GitHub-native bg #0D1117 -->
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=2200&pause=550&color=FFFFFF&center=true&vCenter=true&width=850&height=70&lines=vatsa-joshi.;building+agents+that+ship.;full-stack+ai+engineer.;agentic+%C2%B7+RAG+%C2%B7+fine-tuning.;wrote+a+transformer+in+rust.;ieee-published+%C2%B7+deepfake+net.;open-source+%C2%B7+pioneer-agent+reimpl.;multi-agent+%3E+monolith.;tokens%2Fsec+%3E+tokens%2Fdollar." alt="vatsa joshi"/>
-
-<br/>
-
-`> agentic systems · RAG · LLM fine-tuning · production infra`
-
-</div>
-
-[portfolio](https://vatsa.online) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/vatsa-joshi) &nbsp;·&nbsp; vatsajoshi2@gmail.com
-
----
-
-### Stack
-
-`Python` · `Rust` · `PyTorch` · `LangChain / LangGraph` · `CrewAI` · `RAG` · `FastAPI` · `Next.js` · `AWS` · `Docker`
+<a href="https://www.vatsajoshi.in/light">
+<picture>
+<source media="(max-width: 600px)" srcset="profile/film-phone.svg">
+<img src="profile/film.svg" width="100%" alt="Vatsa Joshi. Let there be agents. You are Vatsa Joshi. 2x Founding Engineer. You own it end to end. If it breaks at night, it is yours. You do not demo. You deploy. You build the agent. Then you attack it. Begin.">
+</picture>
+</a>
 
 <p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+<a href="https://www.vatsajoshi.in/light"><img src="profile/btn-live.svg" height="40" alt="Move the sun"></a>
+<a href="https://www.vatsajoshi.in"><img src="profile/btn-site.svg" height="40" alt="Portfolio"></a>
+<a href="https://www.vatsajoshi.in/brief"><img src="profile/btn-brief.svg" height="40" alt="Me in 20 seconds"></a>
+<a href="https://www.vatsajoshi.in/assets/Vatsa_Joshi_Resume.pdf"><img src="profile/btn-resume.svg" height="40" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/vatsa-joshi"><img src="profile/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
