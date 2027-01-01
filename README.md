@@ -1,14 +1,21 @@
-<a href="https://www.vatsajoshi.in/light">
 <picture>
-<source media="(max-width: 600px)" srcset="profile/film-phone.svg">
-<img src="profile/film.svg" width="100%" alt="Vatsa Joshi. Let there be agents. You are Vatsa Joshi. 2x Founding Engineer. You own it end to end. If it breaks at night, it is yours. You do not demo. You deploy. You build the agent. Then you attack it. Begin.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/hero-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="profile/hero-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/hero-dark.svg">
+  <img alt="Vatsa Joshi, 2x Founding Engineer at Optivus Technologies and Starborn. A chrome hand steals the dot off the i in Joshi, plays with it, and flicks it back." src="profile/hero-light.svg" width="100%">
 </picture>
-</a>
 
-<p align="center">
-<a href="https://www.vatsajoshi.in/light"><img src="profile/btn-live.svg" height="40" alt="Move the sun"></a>
-<a href="https://www.vatsajoshi.in"><img src="profile/btn-site.svg" height="40" alt="Portfolio"></a>
-<a href="https://www.vatsajoshi.in/brief"><img src="profile/btn-brief.svg" height="40" alt="Me in 20 seconds"></a>
-<a href="https://www.vatsajoshi.in/assets/Vatsa_Joshi_Resume.pdf"><img src="profile/btn-resume.svg" height="40" alt="Resume"></a>
-<a href="https://www.linkedin.com/in/vatsa-joshi"><img src="profile/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
-</p>
+### I ship AI agents. Then I attack them.
+
+At **Optivus Technologies** I was the first engineer after the founders. I take client work from the first call to running it after launch. At **Starborn**, a US behavioral-science parenting startup, I build the product and the agents inside it.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/job-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="profile/job-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/job-dark.svg">
+  <img alt="It acts: agents that call the tools, wait for a yes, and finish the job. It finds: retrieval that pulls the one page that matters, and cites it. It survives: I attack my own agents before anyone else gets the chance." src="profile/job-light.svg" width="100%">
+</picture>
+
+**In the open:** [evals](https://github.com/Vatsa10/evals) breaks agents and keeps every failure as a test. [claude-multimodel](https://github.com/Vatsa10/claude-multimodel) runs Claude Code on other companies' models. [tally-agent](https://github.com/Vatsa10/tally-agent) does the books and lets a human sign. [Pointer](https://github.com/Vatsa10/typesafe-computer-use-win) hears you, then uses your computer for you.
+
+**Find me:** [vatsajoshi.in](https://www.vatsajoshi.in), [resume](https://www.vatsajoshi.in/assets/Vatsa_Joshi_Resume.pdf), [LinkedIn](https://www.linkedin.com/in/vatsa-joshi), [X](https://x.com/Vatsa404)
