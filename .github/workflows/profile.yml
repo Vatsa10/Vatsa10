@@ -1,10 +1,7 @@
 name: Follow the sun
 on:
-  schedule: # dawn, day, dusk and night
-    - cron: "37 23 * * *"
-    - cron: "37 4 * * *"
-    - cron: "37 11 * * *"
-    - cron: "37 15 * * *"
+  schedule: # every 15 minutes; it only commits when something changed
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 profile/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
